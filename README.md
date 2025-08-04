@@ -9,7 +9,7 @@ Personal tmux configuration with Emacs-style keybindings.
 git clone [your-repo-url] ~/code/tmux
 
 # Create symlink
-ln -sf ~/code/tmux/tmux.conf ~/.tmux.conf
+ln -sf ~/code/tmux/dottmux.conf ~/.tmux.conf
 
 # Reload tmux config (inside tmux)
 tmux source-file ~/.tmux.conf
